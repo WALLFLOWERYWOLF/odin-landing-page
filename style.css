@@ -85,3 +85,43 @@ button {
   text-align: center;
   align-content: center;
 }
+
+/* card section */
+
+.card-section-container {
+  width: 100%;
+  text-align: center;
+  background-color: white;
+  padding: 50px 0 100px 0;
+}
+
+.card-header {
+  font-size: 36px;
+  font-weight: 900;
+  color: #1f2937;
+  margin-bottom: 50px;
+}
+
+.card-container {
+  display: flex;
+  gap: 48px;
+  justify-content: center;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-image {
+  border: 5px solid blue;
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+}
+
+.card-description {
+  width: 150px;
+}
