@@ -190,3 +190,11 @@ a {
 .action-description {
   color: #e5e7eb;
 }
+
+/* footer section */
+
+.footer {
+  color: #e5e7eb;
+  text-align: center;
+  padding: 36px;
+}
