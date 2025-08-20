@@ -26,7 +26,7 @@ a {
   font-size: 18px;
 }
 
-button {
+.hero-signup {
   background-color: #3882f6;
   padding: 8px 36px;
   color: #f9faf8;
@@ -151,4 +151,42 @@ button {
   justify-content: flex-end;
   font-size: 18px;
   font-weight: bold;
+}
+
+/* action section */
+
+.action-signup {
+  background-color: #3882f6;
+  padding: 8px 36px;
+  color: #f9faf8;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 600;
+  border: 2px solid;
+}
+
+.action-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3882f6;
+  width: 70%;
+  padding: 50px 100px 50px 100px;
+  border-radius: 8px;
+  margin: auto;
+}
+
+.action-section-container {
+  background-color: #f9faf8;
+  padding-block: 100px;
+}
+
+.action-heading {
+  font-size: 24px;
+  font-weight: 600;
+  color: #e5e7eb;
+}
+
+.action-description {
+  color: #e5e7eb;
 }
